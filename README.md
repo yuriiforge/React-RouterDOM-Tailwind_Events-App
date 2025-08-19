@@ -1,8 +1,45 @@
-# React + Vite
+# 📅 Events React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **React Single Page Application (SPA)** for managing events.  
+The app demonstrates how to perform **basic CRUD operations (Create, Read, Update, Delete)** on events stored locally, enhanced with **TanStack Query** for state synchronization and caching.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- ✅ View a list of all events
+- ➕ Add a new event (form with validation)
+- ✏️ Edit an existing event (with optimistic updates)
+- ❌ Delete an event
+- 🔄 TanStack Query for data fetching, caching, and optimistic updates
+- 🎨 Responsive UI with modals for editing/creating events
+
+## 🛠️ Technologies Used
+
+- [React] – frontend library
+- [React Router] – client-side routing (SPA navigation)
+- [TanStack Query] – server-state & async state management
+- [Vite] – bundler and dev server
+
+## 📦 Installation
+
+1. Clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/your-username/events-react-app.git
+cd events-react-app
+npm install
+cd ./backend
+npm install
+```
+
+2. Start the backend server:
+
+```bash
+cd ./backend
+npm run start
+```
+
+3. Start the development front-end server:
+
+```bash
+npm run dev
+```
