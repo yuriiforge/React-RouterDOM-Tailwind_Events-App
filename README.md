@@ -24,7 +24,7 @@ The app demonstrates how to perform **basic CRUD operations (Create, Read, Updat
 1. Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/your-username/events-react-app.git
+git clone https://github.com/yuriiforge/React-RouterDOM-Tanstack_Events-App.git
 cd events-react-app
 npm install
 cd ./backend
